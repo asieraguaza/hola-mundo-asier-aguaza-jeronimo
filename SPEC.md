@@ -29,3 +29,18 @@ Este documento define el comportamiento esperado para la aplicación web "Hola M
 * CA-1: Al cargar la aplicación debe verse el texto "Hola Mundo".
 * CA-2: Si el usuario introduce "Ana" y pulsa el botón, debe mostrarse "Hola, Ana".
 * CA-3: Si el campo está vacío y el usuario pulsa el botón, debe seguir mostrándose "Hola Mundo".
+
+## --- MEJORA: BOTÓN DE LIMPIAR ---
+
+## Requisitos Funcionales (Mejora)
+* RF-5: La aplicación debe incluir un botón para limpiar el contenido del campo de texto y restablecer el saludo.
+
+## Casos de Uso (Mejora)
+### Caso de Uso 4: Limpiar la pantalla
+1. El usuario tiene un nombre escrito en el campo de texto y un saludo personalizado en pantalla.
+2. El usuario pulsa el botón "Limpiar".
+3. La aplicación responde vaciando el campo de texto y restableciendo el mensaje a "Hola Mundo".
+
+## Criterios de Aceptación (Mejora)
+* CA-4: Al hacer clic en el botón de limpiar, el valor del input de texto debe quedar completamente vacío.
+* CA-5: Al hacer clic en el botón de limpiar, el texto del saludo debe volver a ser "Hola Mundo".
