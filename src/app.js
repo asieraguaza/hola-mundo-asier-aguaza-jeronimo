@@ -9,3 +9,9 @@ document.getElementById('saludar-btn').addEventListener('click', () => {
         resultado.textContent = `Hola, ${nombre}`;
     }
 });
+
+// Lógica para el botón de limpiar
+document.getElementById('limpiar-btn').addEventListener('click', () => {
+    document.getElementById('nombre-input').value = '';
+    document.getElementById('resultado-saludo').textContent = 'Hola Mundo';
+});
