@@ -30,4 +30,23 @@ describe('Pruebas funcionales de la aplicación Hola Mundo', () => {
         const saludoElement = document.getElementById('resultado-saludo');
         expect(saludoElement.textContent).toBe('Hola, Ana');
     });
+
+    test('RF-5: Debe limpiar el input y restablecer el saludo al pulsar el botón limpiar', () => {
+        const input = document.getElementById('nombre-input');
+        const botonSaludar = document.getElementById('saludar-btn');
+        const botonLimpiar = document.getElementById('limpiar-btn');
+        const saludoElement = document.getElementById('resultado-saludo');
+
+        // 1. Simulamos que primero escribimos y saludamos
+        input.value = 'Carlos';
+        botonSaludar.click();
+        expect(saludoElement.textContent).toBe('Hola, Carlos');
+
+        // 2. Simulamos pulsar el botón de limpiar
+        botonLimpiar.click();
+
+        // 3. Comprobamos los criterios de aceptación
+        expect(input.value).toBe(''); // Input vacío
+        expect(saludoElement.textContent).toBe('Hola Mundo'); // Saludo restablecido
+    });
 });
