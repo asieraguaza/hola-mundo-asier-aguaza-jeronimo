@@ -14,8 +14,8 @@ describe('Pruebas funcionales de la aplicación Hola Mundo', () => {
     });
 
     test('RF-1: Debe mostrar el saludo inicial Hola Mundo', () => {
-        // ERROR INTENCIONAL: Buscamos 'mensaje-saludo', pero en el HTML se llamará de otra forma
-        const saludoElement = document.getElementById('mensaje-saludo');
+        // ERROR INTENCIONAL: Buscamos 'resultado-saludo', pero en el HTML se llamará de otra forma
+        const saludoElement = document.getElementById('resultado-saludo');
         expect(saludoElement.textContent).toBe('Hola Mundo');
     });
 
@@ -27,7 +27,7 @@ describe('Pruebas funcionales de la aplicación Hola Mundo', () => {
         boton.click(); // Simulamos el clic del usuario
         
         // ERROR INTENCIONAL: Mismo ID erróneo
-        const saludoElement = document.getElementById('mensaje-saludo');
+        const saludoElement = document.getElementById('resultado-saludo');
         expect(saludoElement.textContent).toBe('Hola, Ana');
     });
 });
